@@ -40,7 +40,6 @@ conditions:
 #
 hisat2_static:
   - x: /ou/se/trouve/hisat2/index
-  - phred-64: true
   - rna-strandness: RF
   - downstream-transcriptome-assembly: true
   - reorder: true
